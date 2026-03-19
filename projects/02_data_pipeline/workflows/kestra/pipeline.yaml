@@ -1,0 +1,42 @@
+# Kestra Workflow Configuration
+#
+# TODO: Define your ETL workflow
+#
+# Learning objectives:
+# 1. Define tasks and dependencies
+# 2. Schedule workflows
+# 3. Handle retries and failures
+# 4. Set up notifications
+#
+# Reference: DE Zoomcamp Module 2
+
+# Example workflow structure (adapt to your needs):
+#
+# id: ml_pipeline
+# namespace: dev
+# description: ML Data Pipeline
+#
+# tasks:
+#   - id: extract
+#     type: io.kestra.plugin.scripts.python.Commands
+#     commands:
+#       - python pipelines/etl/extract.py
+#
+#   - id: transform
+#     type: io.kestra.plugin.scripts.python.Commands
+#     commands:
+#       - python pipelines/etl/transform.py
+#     dependsOn:
+#       - extract
+#
+#   - id: load
+#     type: io.kestra.plugin.scripts.python.Commands
+#     commands:
+#       - python pipelines/etl/load.py
+#     dependsOn:
+#       - transform
+#
+# triggers:
+#   - id: schedule
+#     type: io.kestra.core.models.triggers.types.Schedule
+#     cron: "0 0 * * *"  # Daily at midnight
