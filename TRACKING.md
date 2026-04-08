@@ -22,6 +22,7 @@
 | Phase 3: Production LLMs | Not Started | ___/___/___ | ___/___/___ | 0% |
 | Phase 4: System Design | Not Started | ___/___/___ | ___/___/___ | 0% |
 | Phase 5: Capstone | Not Started | ___/___/___ | ___/___/___ | 0% |
+| Phase 6: AI Product | Not Started | ___/___/___ | ___/___/___ | 0% |
 
 ---
 
@@ -212,6 +213,42 @@
 
 ---
 
+## Phase 6: AI Product Engineering
+
+### Status: Not Started
+
+| Week | Task | Status | Hours | Notes |
+|------|------|--------|-------|-------|
+| 1 | JWT Authentication | [ ] | ___ | |
+| 1 | Password Hashing | [ ] | ___ | |
+| 2 | User Registration | [ ] | ___ | |
+| 2 | User Login | [ ] | ___ | |
+| 3 | Streamlit/NiceGUI Basics | [ ] | ___ | |
+| 3 | Frontend Pages | [ ] | ___ | |
+| 4 | Connect to Backend | [ ] | ___ | |
+| 4 | Session Management | [ ] | ___ | |
+| 5 | PostgreSQL Setup | [ ] | ___ | |
+| 5 | SQLAlchemy Models | [ ] | ___ | |
+| 6 | File Uploads | [ ] | ___ | |
+| 6 | Chat History | [ ] | ___ | |
+| 7 | Docker Compose | [ ] | ___ | |
+| 7 | Environment Variables | [ ] | ___ | |
+| 8 | Production Deployment | [ ] | ___ | |
+| 8 | Final Documentation | [ ] | ___ | |
+
+### Project Deliverables
+
+| Deliverable | Status | Link/Notes |
+|-------------|--------|------------|
+| Authentication System | [ ] | |
+| User Database | [ ] | |
+| Web Frontend | [ ] | |
+| ML Integration | [ ] | |
+| Docker Deployment | [ ] | |
+| Live Application | [ ] | |
+
+---
+
 ## Skills Checklist
 
 ### Programming and Tools
@@ -260,6 +297,15 @@
 | System Architecture | Novice | [ ] Novice [ ] Intermediate [ ] Advanced [ ] Expert |
 | ML System Design | Novice | [ ] Novice [ ] Intermediate [ ] Advanced [ ] Expert |
 | Scalability | Novice | [ ] Novice [ ] Intermediate [ ] Advanced [ ] Expert |
+
+### Product Engineering
+
+| Skill | Level | Self-Assessment |
+|-------|-------|-----------------|
+| Authentication (JWT) | Novice | [ ] Novice [ ] Intermediate [ ] Advanced [ ] Expert |
+| Web Frontend (Python) | Novice | [ ] Novice [ ] Intermediate [ ] Advanced [ ] Expert |
+| Database Design | Novice | [ ] Novice [ ] Intermediate [ ] Advanced [ ] Expert |
+| Full-Stack Development | Novice | [ ] Novice [ ] Intermediate [ ] Advanced [ ] Expert |
 
 ---
 
@@ -311,7 +357,8 @@
 
 ### Before Applying to Senior Roles
 
-- [ ] All 5 projects completed and deployed
+- [ ] All 6 projects completed and deployed
+- [ ] AI SaaS product with authentication
 - [ ] GitHub portfolio ready
 - [ ] 2-3 blog posts published
 - [ ] System design interview ready

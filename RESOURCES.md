@@ -270,6 +270,47 @@ Use for filling knowledge gaps:
 
 ---
 
+## Phase 6: AI Product Engineering
+
+### Frontend Frameworks (Python)
+
+| Framework | Link | Best For |
+|-----------|------|----------|
+| Streamlit | [streamlit.io](https://streamlit.io) | Data apps, ML demos |
+| NiceGUI | [nicegui.io](https://nicegui.io) | Full web apps |
+| Reflex | [reflex.dev](https://reflex.dev) | Production apps |
+| Gradio | [gradio.app](https://gradio.app) | ML demos |
+
+### Authentication
+
+| Resource | Link | Purpose |
+|----------|------|---------|
+| FastAPI Security | [fastapi.tiangolo.com/tutorial/security/](https://fastapi.tiangolo.com/tutorial/security/) | Auth tutorial |
+| JWT.io | [jwt.io](https://jwt.io) | Token debugging |
+| python-jose | [github.com/mpdavis/python-jose](https://github.com/mpdavis/python-jose) | JWT library |
+
+### Database
+
+| Resource | Link | Purpose |
+|----------|------|---------|
+| PostgreSQL | [postgresql.org](https://www.postgresql.org) | Production database |
+| SQLAlchemy | [sqlalchemy.org](https://www.sqlalchemy.org) | Python ORM |
+| Alembic | [alembic.sqlalchemy.org](https://alembic.sqlalchemy.org) | Migrations |
+
+### Deployment
+
+| Platform | Link | Free Tier |
+|----------|------|-----------|
+| Render | [render.com](https://render.com) | Yes |
+| Railway | [railway.app](https://railway.app) | $5/month free |
+| Hugging Face Spaces | [huggingface.co/spaces](https://huggingface.co/spaces) | Yes |
+
+### Full Resource Guide
+
+See [Product Engineering Resources](resources/PRODUCT_ENGINEERING_RESOURCES.md) for complete tutorials and videos.
+
+---
+
 ## Resource Cost Estimate
 
 | Resource | Cost |

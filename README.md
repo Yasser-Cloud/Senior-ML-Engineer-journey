@@ -1,6 +1,6 @@
 # Senior ML Engineer Roadmap
 
-> A comprehensive, project-based learning path to take you from Junior to Senior ML Engineer in 10 months.
+> A comprehensive, project-based learning path to take you from Junior to Senior ML Engineer in 12 months.
 
 ---
 
@@ -36,7 +36,7 @@
 
 ---
 
-## 10-Month Overview
+## 12-Month Overview
 
 ```
 Month 1-2: Production ML with Made With ML
@@ -53,6 +53,9 @@ Month 7-8: System Design with Udemy Bootcamp
 
 Month 9-10: Capstone Project
            └── Build: Your signature ML product
+
+Month 11-12: AI Product Engineering
+           └── Build: Full AI SaaS with auth, frontend, deployment
 ```
 
 ---
@@ -66,6 +69,7 @@ Month 9-10: Capstone Project
 | 3 | [phases/PHASE_3_LLMPROD.md](phases/PHASE_3_LLMPROD.md) | 2 months | LLM Twin Course |
 | 4 | [phases/PHASE_4_SYSDESIGN.md](phases/PHASE_4_SYSDESIGN.md) | 2 months | Udemy Bootcamp |
 | 5 | [phases/PHASE_5_CAPSTONE.md](phases/PHASE_5_CAPSTONE.md) | 2 months | All resources |
+| 6 | [phases/PHASE_6_PRODUCT.md](phases/PHASE_6_PRODUCT.md) | 2 months | AI Product Engineering |
 
 ---
 
@@ -78,6 +82,7 @@ Month 9-10: Capstone Project
 | [03_llm_rag_prod](projects/03_llm_rag_prod/) | 3 | Production LLM system |
 | [04_recommendation](projects/04_recommendation/) | 4 | Recommendation system design |
 | [05_capstone](projects/05_capstone/) | 5 | Your signature project |
+| [06_ai_saas](projects/06_ai_saas/) | 6 | Full AI SaaS with frontend |
 
 ---
 
@@ -104,9 +109,9 @@ Use [INTERVIEW_PREP.md](INTERVIEW_PREP.md) when ready to apply for Senior roles.
 
 | Time Available | Duration to Complete |
 |----------------|---------------------|
-| 5-10 hours/week | 10 months |
-| 10-15 hours/week | 7 months |
-| 15-20 hours/week | 5 months |
+| 5-10 hours/week | 12 months |
+| 10-15 hours/week | 8 months |
+| 15-20 hours/week | 6 months |
 
 ---
 
@@ -114,7 +119,8 @@ Use [INTERVIEW_PREP.md](INTERVIEW_PREP.md) when ready to apply for Senior roles.
 
 By the end, you will have:
 
-- [ ] 5 production-ready projects in your portfolio
+- [ ] 6 production-ready projects in your portfolio
+- [ ] Full AI SaaS product with authentication
 - [ ] 2-3 open source contributions
 - [ ] 2-3 technical blog posts
 - [ ] System design interview skills

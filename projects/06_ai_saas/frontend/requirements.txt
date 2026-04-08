@@ -1,0 +1,19 @@
+# Frontend Dependencies
+
+# Choose ONE of the following:
+
+# Option 1: Streamlit (easiest)
+streamlit>=1.28.0
+
+# Option 2: NiceGUI (clean code)
+nicegui>=1.4.0
+
+# Option 3: Reflex (React-like)
+reflex>=0.3.0
+
+# Option 4: Gradio (quick demos)
+gradio>=4.0.0
+
+# HTTP client
+requests>=2.31.0
+httpx>=0.24.0

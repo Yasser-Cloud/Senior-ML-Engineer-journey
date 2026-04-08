@@ -1,0 +1,126 @@
+# Docker Compose for AI SaaS
+#
+# TODO: Configure your full-stack deployment
+#
+# Services:
+# - db: PostgreSQL database
+# - backend: FastAPI application
+# - frontend: Streamlit/NiceGUI/Reflex (choose one)
+# - nginx: Reverse proxy (optional)
+
+version: '3.8'
+
+services:
+  # PostgreSQL Database
+  db:
+    image: postgres:15-alpine
+    container_name: ai_saas_db
+    environment:
+      POSTGRES_USER: ${DB_USER:-postgres}
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-postgres}
+      POSTGRES_DB: ${DB_NAME:-ai_saas}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./database/schema.sql:/docker-entrypoint-initdb.d/schema.sql
+    ports:
+      - "5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${DB_USER:-postgres}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - ai_saas_network
+
+  # FastAPI Backend
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: ai_saas_backend
+    environment:
+      DATABASE_URL: postgresql://${DB_USER:-postgres}:${DB_PASSWORD:-postgres}@db:5432/${DB_NAME:-ai_saas}
+      SECRET_KEY: ${SECRET_KEY:-change-this-in-production}
+      ALGORITHM: ${ALGORITHM:-HS256}
+      ACCESS_TOKEN_EXPIRE_MINUTES: ${ACCESS_TOKEN_EXPIRE_MINUTES:-30}
+    ports:
+      - "8000:8000"
+    depends_on:
+      db:
+        condition: service_healthy
+    volumes:
+      - ./backend:/app
+    networks:
+      - ai_saas_network
+    # TODO: Uncomment for production
+    # restart: always
+
+  # Frontend (choose ONE - uncomment the one you want)
+  
+  # Option 1: Streamlit
+  # frontend:
+  #   build:
+  #     context: ./frontend/streamlit_app
+  #     dockerfile: Dockerfile
+  #   container_name: ai_saas_frontend
+  #   environment:
+  #     API_URL: http://backend:8000
+  #   ports:
+  #     - "8501:8501"
+  #   depends_on:
+  #     - backend
+  #   networks:
+  #     - ai_saas_network
+
+  # Option 2: NiceGUI
+  # frontend:
+  #   build:
+  #     context: ./frontend/nicegui_app
+  #     dockerfile: Dockerfile
+  #   container_name: ai_saas_frontend
+  #   environment:
+  #     API_URL: http://backend:8000
+  #   ports:
+  #     - "8080:8080"
+  #   depends_on:
+  #     - backend
+  #   networks:
+  #     - ai_saas_network
+
+  # Option 3: Reflex
+  # frontend:
+  #   build:
+  #     context: ./frontend/reflex_app
+  #     dockerfile: Dockerfile
+  #   container_name: ai_saas_frontend
+  #   environment:
+  #     API_URL: http://backend:8000
+  #   ports:
+  #     - "3000:3000"
+  #   depends_on:
+  #     - backend
+  #   networks:
+  #     - ai_saas_network
+
+  # Nginx Reverse Proxy (optional, for production)
+  # nginx:
+  #   image: nginx:alpine
+  #   container_name: ai_saas_nginx
+  #   ports:
+  #     - "80:80"
+  #     - "443:443"
+  #   volumes:
+  #     - ./nginx.conf:/etc/nginx/nginx.conf:ro
+  #     - ./ssl:/etc/nginx/ssl:ro
+  #   depends_on:
+  #     - backend
+  #     - frontend
+  #   networks:
+  #     - ai_saas_network
+
+volumes:
+  postgres_data:
+
+networks:
+  ai_saas_network:
+    driver: bridge
